@@ -1,0 +1,24 @@
+name: Suggest a listing or report a change
+description: Share a free plan, correct a quota or flag a closed offer.
+title: '[Directory] '
+body:
+  - type: input
+    id: provider
+    attributes:
+      label: Provider and plan
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official terms or pricing URL
+      description: Please avoid referral links.
+    validations:
+      required: true
+  - type: textarea
+    id: conditions
+    attributes:
+      label: What is free, and what are the conditions?
+      description: Include limits, region, card policy, renewal costs and the date you checked.
+    validations:
+      required: true

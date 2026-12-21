@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HostAtlas — Awesome Free Hosting + Domains</title>
+  <meta name="description" content="Compare free hosting, VPS, subdomains, DNS, email and storage. Check credit card requirements, eligibility and renewal conditions before you sign up.">
+  <link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><nav class="wrap" aria-label="Main">
+    <a class="brand" href="./"><img src="mark.svg" alt="" width="34">HostAtlas</a>
+    <a href="#directory" id="browse">Directory</a><a href="#names">Names</a><a href="#guides">Guides</a>
+    <button id="saved" aria-pressed="false"><i data-icon="save"></i>Saved <span>0</span></button>
+    <div class="grow"></div><a class="suggest" href="https://github.com/ricotriwahyu/Awesome-Free-Hosting/issues/new?template=listing.yml" target="_blank" rel="noopener">+ Suggest a listing</a>
+    <a class="github" href="https://github.com/ricotriwahyu/Awesome-Free-Hosting" aria-label="GitHub repository"><img src="assets/github.svg" alt="" width="18"><b>Star on GitHub</b></a>
+  </nav></header>
+  <main>
+    <section class="hero"><div class="wrap">
+      <img class="art" src="atlas.svg" alt="">
+      <div class="eyebrow"><span></span>Open-source directory <em>/</em> <span id="summary">Daily link checks</span></div>
+      <h1>Free hosting <span>&amp; domains.</span></h1>
+      <p>Find a home for your next project. Compare free plans, usage limits and renewal terms before you sign up.</p>
+      <label class="search"><i data-icon="search"></i><input type="search" id="query" aria-label="Search directory" placeholder="Search hosts, domains, or features…"><kbd>/</kbd></label>
+      <div class="quick"><span>Popular</span><button data-cat="VPS &amp; cloud">Free VPS</button><button data-cat="Subdomains">Subdomains</button><button data-cat="PHP hosting">PHP &amp; MySQL</button><button data-query="Indonesia">Indonesia</button></div>
+    </div></section>
+    <section class="wrap" id="directory" aria-label="Browse listings">
+      <div class="tabs" id="groups"></div>
+      <div class="layout">
+        <aside><div class="sideHead"><h2>Filters</h2><button class="clear">Reset</button></div>
+          <fieldset><legend>Access</legend>
+            <label><input type="checkbox" id="ongoing">Ongoing free plan</label>
+            <label><input type="checkbox" id="cardless">No credit card</label>
+            <label><input type="checkbox" id="custom">Custom domain support<small>Connect a name you own</small></label>
+            <label><input type="checkbox" id="bundles">Include paid bundles</label>
+          </fieldset>
+          <label class="field">Offer type<select id="offer"><option value="">All offer types</option></select></label>
+          <label class="field">Source status<select id="health"><option value="">All sources</option><option value="up">Reachable</option><option value="unknown">Unconfirmed</option><option value="missing">Missing</option></select></label>
+          <h3>Categories</h3><div id="categories"></div>
+        </aside>
+        <div class="list"><div class="toolbar"><h2 id="heading">All listings</h2><output id="count" aria-live="polite"></output><div class="grow"></div>
+          <button id="toggle" aria-expanded="false"><i data-icon="tune"></i>Filters</button>
+          <label class="sort"><i data-icon="sort"></i><select id="sort" aria-label="Sort listings"><option>Featured</option><option>Name A–Z</option><option>Newest</option><option>Last reviewed</option></select></label>
+          <button id="export"><i data-icon="download"></i>Export</button>
+        </div>
+        <div id="filters"></div><p id="hint" hidden></p>
+        <div id="tray" hidden><span id="picks"></span><div class="grow"></div><button id="unpick">Clear</button><button class="primary" id="compare">Compare</button></div>
+        <div id="cards"><p>Loading listings…</p></div><button id="more" hidden>Show more</button>
+        <div id="empty" hidden><h3>No matching listings</h3><p>Try a broader search or clear your filters.</p><button class="clear primary">Show all listings</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap" id="names">
+      <div class="eyebrow">NAME PREVIEW</div><h2>Try a project address</h2>
+      <p>Compare address formats before registering. This preview stays in your browser. It does not check availability or reserve a name.</p>
+      <label class="search"><i data-icon="search"></i><input id="label" type="text" value="my-project" spellcheck="false" autocomplete="off" aria-label="Project name" placeholder="Your project name"></label>
+      <div id="suggestions" aria-live="polite"></div>
+      <div class="tools"><span>Useful checks</span><a href="https://lookup.icann.org/en" target="_blank" rel="noopener">Registration lookup ↗</a><a href="https://dnschecker.org/" target="_blank" rel="noopener">DNS propagation ↗</a><a href="https://internet.nl/" target="_blank" rel="noopener">HTTPS &amp; DNSSEC ↗</a></div>
+    </section>
+    <section class="guides" id="guides"><div class="wrap"><div class="eyebrow">FIELD NOTES</div><h2>From idea to launch</h2><p>Pick a setup to see the steps, providers and limits.</p><div id="guideList"></div>
+      <h2>Domain essentials</h2>
+      <details><summary>Can I get a free .com or .dev forever?</summary><p>No unrestricted, permanently free .com or .dev registration is verified here. Student benefits and hosting bundles can cover the first term. Check the renewal rate, billing currency and auto-renewal setting at checkout.</p></details>
+      <details><summary>What is the difference between a domain, a subdomain and DNS?</summary><p>A registration gives you rights under a registry’s rules for a set term. A shared subdomain depends on the parent owner. DNS hosting publishes records for a name you control; it does not register or renew the name.</p></details>
+      <details><summary>How do I connect a custom domain?</summary><p>Add the domain to the hosting project first. Copy its exact DNS records into the authoritative DNS provider. Usually a subdomain uses a CNAME and an apex uses A, AAAA or provider-specific flattening. Keep existing mail records, verify ownership, then enable HTTPS. Remove obsolete DNS pointers when deleting a project.</p></details>
+      <details><summary>What do the free-plan and source labels mean?</summary><p>Ongoing plans have no advertised trial deadline. They can still have usage caps, eligibility checks and inactivity rules. A successful link check only shows that the source replied. Review prices and terms at signup. A dashboard may ask for verification even if an account is free.</p></details>
+      <details id="archive" hidden><summary>Removed listings</summary><div></div></details>
+    </div></section>
+  </main>
+  <footer class="wrap"><span id="updated"></span><a href="directory.json" download>JSON</a><a href="directory.csv" download>CSV</a><a href="directory.md" download>Markdown</a><a href="#">Back to top ↑</a></footer>
+  <dialog aria-labelledby="modalTitle"><form method="dialog"><button class="close" aria-label="Close">×</button></form><h2 id="modalTitle"></h2><div id="content"></div></dialog>
+</body></html>
