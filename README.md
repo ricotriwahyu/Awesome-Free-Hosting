@@ -6,7 +6,7 @@
 
 ![HostAtlas directory preview](preview.png)
 
-[JSON](site/directory.json) · [CSV](site/directory.csv) · [Markdown](https://ricotriwahyu.github.io/Awesome-Free-Hosting/directory.md) · [Daily checks](https://github.com/ricotriwahyu/Awesome-Free-Hosting/actions/workflows/publish.yml) · Snapshot: 2026-12-24 UTC
+[JSON](site/directory.json) · [CSV](site/directory.csv) · [Markdown](https://ricotriwahyu.github.io/Awesome-Free-Hosting/directory.md) · [Daily checks](https://github.com/ricotriwahyu/Awesome-Free-Hosting/actions/workflows/publish.yml) · Snapshot: 2026-12-25 UTC
 
 **Quick filters:** [No card](https://ricotriwahyu.github.io/Awesome-Free-Hosting/?cardless=1) · [VPS & cloud](https://ricotriwahyu.github.io/Awesome-Free-Hosting/?category=VPS+%26+cloud&ongoing=1) · [Indonesia](https://ricotriwahyu.github.io/Awesome-Free-Hosting/?q=Indonesia&bundles=1) · [Student benefits](https://ricotriwahyu.github.io/Awesome-Free-Hosting/?offer=Student) · [Free subdomains](https://ricotriwahyu.github.io/Awesome-Free-Hosting/?category=Subdomains) · [Custom domain support](https://ricotriwahyu.github.io/Awesome-Free-Hosting/?custom=1)
 
