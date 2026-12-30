@@ -2,7 +2,7 @@
 
 **[Browse HostAtlas](https://ricotriwahyu.github.io/Awesome-Free-Hosting/)** · [Hosting](https://ricotriwahyu.github.io/Awesome-Free-Hosting/?group=Hosting) · [Domain offers](https://ricotriwahyu.github.io/Awesome-Free-Hosting/?group=Domains) · [Name preview](https://ricotriwahyu.github.io/Awesome-Free-Hosting/#names) · [Setup guides](https://ricotriwahyu.github.io/Awesome-Free-Hosting/#guides) · [Suggest a resource](https://github.com/ricotriwahyu/Awesome-Free-Hosting/issues/new?template=listing.yml)
 
-117 listings across 18 categories. Compare up to three options, save a shortlist, and download renewal reminders without creating an account.
+118 listings across 18 categories. Compare up to three options, save a shortlist, and download renewal reminders without creating an account.
 
 ![HostAtlas directory preview](preview.png)
 
@@ -28,6 +28,7 @@
 | [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) | Ongoing | 1 GB site · 100 GB soft monthly bandwidth | Unknown | user.github.io |
 | [Netlify Free](https://www.netlify.com/pricing/) | Ongoing | 300 usage credits per month | Unknown | project.netlify.app |
 | [Firebase Hosting](https://firebase.google.com/pricing) | Ongoing | 10 GB hosting storage | No | project.web.app |
+| [PlankHot](https://plankhot.xyz/pricing) | Ongoing | 3 sites · 20 MB per site | No | name.plankhot.xyz |
 | [Statichost](https://www.statichost.eu/pricing/) | Ongoing | 1 site · 10 GB bandwidth · 100 build minutes | No | Generated statichost.eu address |
 | [DigitalOcean App Platform](https://www.digitalocean.com/pricing/app-platform) | Ongoing | 3 static apps · 1 GiB transfer per app | Unknown | Generated ondigitalocean.app address |
 | [Azure Static Web Apps](https://azure.microsoft.com/en-us/pricing/details/app-service/static/) | Ongoing | 100 GB bandwidth per subscription | Unknown | Generated azurestaticapps.net address |

@@ -97,6 +97,25 @@
       "added": "2026-12-21"
     },
     {
+      "name": "PlankHot",
+      "group": "Hosting",
+      "category": "Static sites",
+      "access": "Ongoing",
+      "card": "No",
+      "custom": "No",
+      "address": "name.plankhot.xyz",
+      "limit": "3 sites · 20 MB per site",
+      "terms": "GitHub sign-in required. Upload static files or a ZIP, or use the online editor. Includes a subdomain and HTTPS. Node.js and PHP hosting have separate terms.",
+      "url": "https://plankhot.xyz/pricing",
+      "icon": "",
+      "color": "f97316",
+      "reviewed": "2026-12-30",
+      "status": null,
+      "checked": null,
+      "lastReachable": null,
+      "added": "2026-12-30"
+    },
+    {
       "name": "Render Web Service",
       "group": "Hosting",
       "category": "Web apps",
