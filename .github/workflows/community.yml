@@ -1,0 +1,48 @@
+name: Community triage
+on:
+  issues:
+    types: [opened]
+  pull_request_target:
+    types: [opened]
+
+# Metadata only. Never check out or execute pull request code here.
+permissions:
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: welcome-${{ github.event.issue.number || github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  welcome:
+    if: github.event.sender.type == 'User'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Label submissions and acknowledge new issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number || github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          path="repos/$GITHUB_REPOSITORY/issues/$NUMBER"
+          if [[ "$GITHUB_EVENT_NAME" == pull_request_target ]]; then
+            if gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$NUMBER/files?per_page=100" --jq '.[].filename' | grep -Fx 'resources.tsv' >/dev/null; then
+              gh api "$path/labels" -f 'labels[]=submission' -f 'labels[]=needs-review' --silent
+            fi
+            exit 0
+          fi
+          marker='<!-- directory-welcome:v1 -->'
+          if gh api --paginate "$path/comments?per_page=100" --jq '.[] | select(.user.login == "github-actions[bot]") | .body' | grep -F "$marker" >/dev/null; then
+            exit 0
+          fi
+          title=$(gh api "$path" --jq '.title')
+          message='Thanks for opening this issue. A maintainer will review it. Please leave out personal information, credentials and private account details.'
+          case "$title" in
+            '[Resource]'*|'[Directory]'*)
+              gh api "$path/labels" -f 'labels[]=submission' -f 'labels[]=needs-review' --silent
+              message='Thanks for the submission! Please include the official source, exact free allowance, card requirements, date checked and any affiliation. We review each request manually. Referral links and invite codes are not accepted.'
+              ;;
+          esac
+          gh api "$path/comments" -f body="$message [Contribution guide](https://github.com/$GITHUB_REPOSITORY/blob/main/CONTRIBUTING.md) $marker" --silent

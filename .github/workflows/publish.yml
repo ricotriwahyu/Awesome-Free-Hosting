@@ -25,6 +25,7 @@ jobs:
         with:
           python-version: '3.13'
       - run: python -m unittest -v
+      - run: python check_catalog.py
       - run: python build.py --check
       - name: Save updated data
         run: |
